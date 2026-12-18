@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="LEOCare.BLL/LEOCare.BLL.csproj" Id="1d43abd8-1e42-4401-af1a-2eab92954f92" />
+  <Project Path="LEOCare.DAL/LEOCare.DAL.csproj" Id="e9a2c3fb-f82d-47ed-a071-b9651a30facf" />
+  <Project Path="LEOCare.GUI/LEOCare.GUI.csproj" Id="3398371e-ef16-4526-8924-481559300251" />
+  <Project Path="LEOCare.Models/LEOCare.Models.csproj" Id="bf2ad1bb-da2e-4242-b2d5-73c33c225c0a" />
+</Solution>

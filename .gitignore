@@ -1,0 +1,37 @@
+# Visual Studio / user-specific
+.vs/
+**/.vs/
+bin/
+obj/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.vsidx
+*.userosscache
+
+# Test output
+TestResults/
+*.trx
+*.coverage
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Local database files and backups
+*.mdf
+*.ldf
+*.ndf
+*.bak
+
+# Exported PDF files
+*.pdf
+
+# Generated output folders
+publish/
+artifacts/
+exports/
+output/

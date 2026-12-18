@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <LangVersion>7.3</LangVersion>
+    <AssemblyName>LichHenTimeRuleHarness</AssemblyName>
+    <RootNamespace>LichHenTimeRuleHarness</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\LEOCare.BLL\LEOCare.BLL.csproj" />
+    <ProjectReference Include="..\..\LEOCare.DAL\LEOCare.DAL.csproj" />
+    <ProjectReference Include="..\..\LEOCare.Models\LEOCare.Models.csproj" />
+  </ItemGroup>
+</Project>
